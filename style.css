@@ -269,6 +269,16 @@ input[type="range"] {
   display: block;
 }
 
+.oc-image2 {
+  max-height: 250px; 
+  width: auto; 
+  height: auto; 
+  border-radius: 10px; 
+  margin-inline: auto; 
+  display: inline-block; 
+  margin-top: 11px;
+}
+
 .darkbg {
   margin-bottom: 10px;
   margin-top: 10px;
