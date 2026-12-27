@@ -21,10 +21,10 @@ body {
   position: relative;
   margin: 0;
   min-height: 100vh;
-  letter-spacing: 2px;
+  letter-spacing: min(2px, 0.5vw);
   text-align: center;
   font-family: "Roffelia", cursive;
-  font-size: 20px;
+  font-size: min(20px, 3vw);
   background-color: white;
 }
 
@@ -270,7 +270,8 @@ input[type="range"] {
 }
 
 .oc-image2 {
-  max-height: 250px; 
+  max-height: min(250px, 30vw);
+  max-width: 95%;
   width: auto; 
   height: auto; 
   border-radius: 10px; 
