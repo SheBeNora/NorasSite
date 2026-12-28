@@ -253,6 +253,11 @@ input[type="range"] {
   height: 100%;
   background-color: rgba(55, 55, 55, var(--bg-opacity));
   border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+.oc:hover {
+  background-color: rgba(55, 55, 55, calc(var(--bg-opacity) + 0.1));
+  transition: background-color 0.3s ease;
 }
 
 .oc-container {
@@ -278,7 +283,15 @@ input[type="range"] {
   margin-inline: auto; 
   display: inline-block; 
   margin-top: 11px;
+  transform: scale(1);
+  transition: transform 0.3s ease;
 }
+
+.oc-image2:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
 
 .darkbg {
   margin-bottom: 10px;
